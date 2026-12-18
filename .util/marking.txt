@@ -4,30 +4,34 @@ rootdir: /home/runner/work/Assessment-Backend-Week-1/Assessment-Backend-Week-1
 plugins: platformdirs-4.16.0
 collected 112 items
 
-days_api/test_api.py FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF [ 45%]
-FFFFFFFFFFFFFFFFFFFFFF                                                   [ 65%]
-days_api/test_date_functions.py FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF  [100%]
+days_api/test_api.py ................................................... [ 45%]
+....FFFF.F.FFFFFF.....                                                   [ 65%]
+days_api/test_date_functions.py .......................................  [100%]
 
-============================= 112 failed in 0.21s ==============================
+======================== 11 failed, 101 passed in 0.27s ========================
 ************* Module app
+days_api/app.py:90:0: C0303: Trailing whitespace (trailing-whitespace)
+days_api/app.py:99:0: C0303: Trailing whitespace (trailing-whitespace)
+days_api/app.py:105:0: C0303: Trailing whitespace (trailing-whitespace)
+days_api/app.py:37:0: C0116: Missing function or method docstring (missing-function-docstring)
+days_api/app.py:55:0: C0116: Missing function or method docstring (missing-function-docstring)
+days_api/app.py:63:8: W0621: Redefining name 'date' from outer scope (line 5) (redefined-outer-name)
+days_api/app.py:70:0: C0116: Missing function or method docstring (missing-function-docstring)
+days_api/app.py:70:0: R1710: Either all return statements in a function should return an expression, or none of them should. (inconsistent-return-statements)
+days_api/app.py:92:0: C0116: Missing function or method docstring (missing-function-docstring)
 days_api/app.py:5:0: W0611: Unused date imported from datetime (unused-import)
 days_api/app.py:7:0: W0611: Unused Response imported from flask (unused-import)
-days_api/app.py:7:0: W0611: Unused request imported from flask (unused-import)
-days_api/app.py:9:0: W0611: Unused convert_to_datetime imported from date_functions (unused-import)
-days_api/app.py:9:0: W0611: Unused get_day_of_week_on imported from date_functions (unused-import)
-days_api/app.py:9:0: W0611: Unused get_days_between imported from date_functions (unused-import)
-days_api/app.py:9:0: W0611: Unused get_current_age imported from date_functions (unused-import)
 ************* Module date_functions
-days_api/date_functions.py:6:0: C0116: Missing function or method docstring (missing-function-docstring)
-days_api/date_functions.py:6:24: W0613: Unused argument 'date_val' (unused-argument)
-days_api/date_functions.py:10:0: C0116: Missing function or method docstring (missing-function-docstring)
-days_api/date_functions.py:10:21: W0613: Unused argument 'first' (unused-argument)
-days_api/date_functions.py:10:38: W0613: Unused argument 'last' (unused-argument)
-days_api/date_functions.py:14:0: C0116: Missing function or method docstring (missing-function-docstring)
-days_api/date_functions.py:14:23: W0613: Unused argument 'date_val' (unused-argument)
-days_api/date_functions.py:18:0: C0116: Missing function or method docstring (missing-function-docstring)
-days_api/date_functions.py:18:20: W0613: Unused argument 'birthdate' (unused-argument)
+days_api/date_functions.py:12:0: C0303: Trailing whitespace (trailing-whitespace)
+days_api/date_functions.py:25:0: C0303: Trailing whitespace (trailing-whitespace)
+days_api/date_functions.py:35:0: C0303: Trailing whitespace (trailing-whitespace)
+days_api/date_functions.py:50:0: C0304: Final newline missing (missing-final-newline)
+days_api/date_functions.py:7:0: C0116: Missing function or method docstring (missing-function-docstring)
+days_api/date_functions.py:17:8: W0707: Consider explicitly re-raising using 'except ValueError as exc' and 'raise ValueError('Unable to convert value to datetime.') from exc' (raise-missing-from)
+days_api/date_functions.py:21:0: C0116: Missing function or method docstring (missing-function-docstring)
+days_api/date_functions.py:32:0: C0116: Missing function or method docstring (missing-function-docstring)
+days_api/date_functions.py:38:0: C0116: Missing function or method docstring (missing-function-docstring)
 
 -----------------------------------
-Your code has been rated at 3.33/10
+Your code has been rated at 7.96/10
 
